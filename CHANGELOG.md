@@ -4,6 +4,8 @@ All notable changes to the Pushover integration for Gladys Assistant.
 
 ## [Unreleased]
 
+## [0.1.9] - 2027-01-01
+
 ### Security
 
 - The `ws` WebSocket library is updated to 8.23.4, which fixes two denial of
